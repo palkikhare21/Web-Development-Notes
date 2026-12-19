@@ -180,6 +180,124 @@ footer {
     color: #ccc;
 }
 
+#vibe {
+    padding: 32px 24px 0;
+}
+
+#vibe > p {
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#street {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+#street img {
+    display: block;
+    width: calc((100% - 24px) / 3);
+    height: auto;
+}
+
+#vibe > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 12px;
+}
+
+#operator {
+    padding: 40px 24px;
+}
+
+#operator > p {
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#operator iframe {
+    display: block;
+    width: 100%;
+    max-width: 1100px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+    margin: 0 auto 24px;
+}
+
+#operator-images {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+#operator-images img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+#follow-us {
+    padding: 40px 24px;
+}
+
+#follow-us > p {
+    margin: 0 0 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#follow-images {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.follow-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+}
+
+.follow-large {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+
+.follow-small-list {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.follow-small-list img,
+.follow-extra img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.follow-extra {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
 @media (max-width: 600px) {
     #category-images {
         flex-wrap: wrap;
@@ -191,6 +309,43 @@ footer {
 
     .benefits-row {
         gap: 20px;
+    }
+
+    #street {
+        flex-wrap: wrap;
+    }
+
+    #street img {
+        width: calc(50% - 6px);
+    }
+
+    #operator {
+        padding: 32px 16px;
+    }
+
+    #operator-images {
+        grid-template-columns: 1fr;
+    }
+
+    #follow-us {
+        padding: 32px 16px;
+    }
+
+    #follow-images {
+        gap: 20px;
+    }
+
+    .follow-row {
+        grid-template-columns: 1fr;
+    }
+
+    .follow-large {
+        aspect-ratio: 3 / 2;
+    }
+
+    .follow-small-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: none;
     }
 
     .benefit {
