@@ -1,3 +1,4 @@
+
 {
     "users": [
         {
@@ -8,6 +9,21 @@
         {
             "id": 2,
             "name": "palak",
+            "age": 22
+        },
+        {
+            "id": 3,
+            "name": "bhargav",
+            "age": 22
+        },
+        {
+            "id": 4,
+            "name": "ishan",
+            "age": 22
+        },
+        {
+            "id": 5,
+            "name": "aditya",
             "age": 22
         }
     ]

@@ -34,7 +34,7 @@ console.log(parseRes);
 
 // fetchhhhhh
 
-/*
+
 let base_url="https://dummyjson.com/users"
 function getData(){
     let response=fetch(base_url)
@@ -48,6 +48,6 @@ function getData(){
         
     }) //promise chaining
 }
-getData()*/
+getData()
 
 
