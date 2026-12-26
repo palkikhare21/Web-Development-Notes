@@ -4,4 +4,10 @@ let car={
     price:"1m"
 }
 localStorage.setItem("car",JSON.stringify(car))
-console.log(localStorage);
+
+console.log(JSON.parse(localStorage.getItem("car")));
+
+console.log(localStorage.length);
+
+// localStorage.removeItem("car")
+// localStorage.clear()
