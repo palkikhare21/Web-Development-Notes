@@ -9,4 +9,10 @@ let q1=document.querySelector("#cont1")
 let q2=document.querySelectorAll(".para")
 console.log(q1);
 console.log(q2);
+// ------------------
 
+let cont=document.querySelector("#box")
+let btn=document.querySelector("#btn")
+btn.addEventListener("click",(e)=>{
+    cont.style.backgroundColor="red"
+})
